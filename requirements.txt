@@ -7,7 +7,7 @@ matplotlib==3.11.2
 seaborn==0.13.2
 
 # Deep Learning Framework
-tensorflow==2.21.0          # GPU-enabled if NVIDIA drivers installed
+tensorflow==2.22.0          # GPU-enabled if NVIDIA drivers installed
 
 # Utility Libraries
 tqdm==4.70.0
