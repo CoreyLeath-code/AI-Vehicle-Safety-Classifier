@@ -11,7 +11,7 @@ tensorflow==2.21.0          # GPU-enabled if NVIDIA drivers installed
 
 # Utility Libraries
 tqdm==4.70.0
-pyyaml==6.0.3
+pyyaml==6.0.5
 
 # Testing & Code Quality
 pytest==9.2.0
